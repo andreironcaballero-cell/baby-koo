@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Forever</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hearts-container">
+        <div class="floating-heart">❤️</div>
+        <div class="floating-heart">💖</div>
+        <div class="floating-heart">💗</div>
+        <div class="floating-heart">❤️</div>
+        <div class="floating-heart">💕</div>
+        <div class="floating-heart">🌸</div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <div class="main-heart">❤️</div>
+            <h1>My Dearest Love,</h1>
+            
+            <div class="letter-content">
+                <p>They say that home is a place, but since I met you, I’ve realized that home is actually a person. It’s the way you laugh at the smallest things, the way you look at me when you think I’m not noticing, and the quiet comfort of just having you nearby.</p>
+                
+                <p>When I look at our photo in the background, I don't just see a picture; I see a thousand memories we’ve built together. I see the challenges we’ve overcome, the dreams we’ve whispered to each other in the dark, and the beautiful future that is still waiting for us to write it.</p>
+                
+                <p>Thank you for choosing me every single day. Thank you for being the person I can share my deepest secrets with and the one I want to celebrate every victory with. You are my greatest adventure.</p>
+                
+                <p>I hope this little page serves as a reminder that no matter how busy life gets, you are always the center of my world. My love for you grows deeper with every sunrise, and I am so incredibly grateful for every second we spend together.</p>
+                
+                <p>Always and forever yours.</p>
+            </div>
+
+            <div class="counter">
+                Together for <span id="days-count">0</span> beautiful days
+            </div>
+
+            <button onclick="alert('You are my soulmate, today and every day after. 🌹')">A Special Note</button>
+        </div>
+    </div>
+
+    <script>
+        // Set anniversary: (Year, Month-1, Day)
+        // May 3, 2021 is (2021, 4, 3)
+        const anniversaryDate = new Date(2021, 4, 3); 
+        const today = new Date();
+        const daysDiff = Math.floor((today - anniversaryDate) / (1000 * 60 * 60 * 24));
+        document.getElementById('days-count').innerText = daysDiff;
+    </script>
+</body>
+</html>
